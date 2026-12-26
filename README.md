@@ -1011,6 +1011,7 @@
 - [Human Protein Atlas](https://www.proteinatlas.org/) - Protein expression data
 - [Chinese Medical Dataset](https://github.com/Mengqi97/chinese-medical-dataset) - Comprehensive collection of Chinese medical datasets for AI research
 - [Arc Virtual Cell Atlas](https://github.com/ArcInstitute/arc-virtual-cell-atlas) - Curated open dataset collection of 602M+ observational and perturbational single-cell profiles for accelerating virtual cell model creation, integrating Tahoe-100M and scBaseCount data with Google Cloud Marketplace distribution (Arc Institute, 2025-2026)
+- [NewScience AI-Designed Drugs Clinical Evidence](https://github.com/founden-bot/ai-designed-drugs-clinical-evidence) - Primary-source dataset of 141 clinical-stage drugs linked to AI (37 AI-designed molecules separated from target/indication selection, ML screening, physics simulation, and non-AI sources), each paired with the verbatim source sentence, source URL, and ClinicalTrials.gov v2 record, plus a zero-dependency live verifier script (`verify.py`), reproducible scoreboard notebook, Zenodo DOI (`10.5281/zenodo.25650586`), and daily-synced web registry/MCP server (CC BY 4.0, 2026)
 
 ### Chemistry & Materials
 - [Materials Project](https://next-gen.materialsproject.org/) - Computational materials database
