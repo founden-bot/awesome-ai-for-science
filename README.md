@@ -159,6 +159,7 @@
 ### Experiment Automation
 - [BioProBench](https://huggingface.co/datasets/GreatCaptainNemo/BioProBench) - Comprehensive benchmark for automatic evaluation of LLMs on biological protocols and procedural understanding
 - [Alhazen](https://chanzuckerberg.github.io/alhazen/) - Extract experimental metadata and protocol information from scientific documents
+- [Labweave AI Experiment Validation Planner](https://github.com/founden-bot/labweave-mcp) - Open-source Python/R CLI, Google Colab notebook, and keyless MCP server that turns computational biology predictions and AI findings into ordered wet-lab validation steps matched to 226 US and European commercial CROs and university core facilities with published prices and turnaround times (MIT License, Zenodo DOI 10.5281/zenodo.25647998, 2026)
 - [Abaqus Agent](https://github.com/Tomsabay/abaqus_agent) - Local simulation QA, physics-contract regression, and AI-driven automation workbench for Abaqus FEA that turns engineering specs into reproducible solved models with deterministic verification gates that refuse doubtful answers instead of returning them (29+ stars, AGPL-3.0, 2026)
 
 ---
