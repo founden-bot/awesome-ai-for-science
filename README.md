@@ -1021,6 +1021,7 @@
 - [Buffio](https://huggingface.co/datasets/2XP/buffio-discoveries) - Open catalog of scientific discoveries made by AI systems, with 143 entries across nine fields (biology, chemistry, physics, mathematics, medicine, climate, astronomy, computing, earth science) each linking to its primary paper, preprint, or official announcement and carrying a filterable evidence status that distinguishes computational predictions from experimentally validated results; CSV/JSON with dataset card and citation files, versioned releases on Zenodo (CC BY 4.0, 2026)
 - [Hugging Face Datasets](https://huggingface.co/datasets) - Comprehensive ML research datasets and scientific data collections
 - [Google Dataset Search](https://datasetsearch.research.google.com/) - Find scientific datasets
+- [Labweave Open Science Datasets](https://github.com/founden-bot/lab-validation-requests) - Open CSV/JSON datasets (CC BY 4.0, Zenodo DOIs, RRID:SCR_029490) indexing published computational findings requesting wet-lab validation, US core facility pricing, 899 US and European PhD/postdoc research labs (https://doi.org/10.5281/zenodo.25789670), and 232 state-certified US well-water testing laboratories, with an open REST API and MCP server (2026)
 
 ### Biology & Medicine
 - [TDC](https://github.com/mims-harvard/TDC) - Therapeutics Data Commons: 66 AI-ready datasets across 22 drug discovery tasks with 29 leaderboards, covering target identification, molecular generation, ADMET prediction, and clinical trial outcomes (Harvard MIMS, NeurIPS 2021/2024)
